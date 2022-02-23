@@ -1,4 +1,4 @@
-The training configuration is in the form of a json file that follows the schema:
+The training configuration is in the form of a `json` file that follows the schema:
 
 ```json
 {
