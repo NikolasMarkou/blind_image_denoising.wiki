@@ -1,5 +1,7 @@
 Describes how the loss function is composed.
+
 # Options
+
 * `hinge`: allow this much error before counting (per pixel)
 * `mae_multiplier`: when calculating total loss multiply MAE loss by this 
   multiplier
@@ -9,7 +11,7 @@ Describes how the loss function is composed.
 * `regularization`: when calculating total loss multiple regularization loss by 
   this multiplier
 
-#### example
+# Example
 ```json
   "loss": {
     "hinge": 2.5,
