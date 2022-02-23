@@ -31,7 +31,7 @@ Describes the type and characteristics of model.
   * `xy_max`: expansion of the normal distribution
   * `kernel_size`: size of each level's convolution kernel
 
-# example
+# Example
 ```json
 "model": {
     "filters": 16,
