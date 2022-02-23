@@ -32,29 +32,30 @@ Describes how to train the model.
 
 # Example
 ```json
-train: {
-    "epochs": 20,
+
+  "train": {
+    "epochs": 50,
     "total_steps": -1,
     "iterations_choice": [1],
     "checkpoints_to_keep": 3,
     "checkpoint_every": 10000,
-    "visualization_number": 5,
+    "visualization_number": 4,
     "visualization_every": 100,
-    "random_batch_iterations": 20,
-    "random_batch_size": [512, 512, 3],
-    "random_batch_min_difference": 0.01,
+    "random_batch_iterations": 10,
+    "random_batch_size": [256, 256, 1],
+    "random_batch_min_difference": 0.1,
     "optimizer": {
-        "decay_rate": 0.9,
-        "decay_steps": 50000,
-        "learning_rate": 0.001,
-        "gradient_clipping_by_norm": 1.0
+      "decay_rate": 0.9,
+      "decay_steps": 20000,
+      "learning_rate": 0.001,
+      "gradient_clipping_by_norm": 1.0
     },
     "prune": {
-      "start_epoch": 0,
+      "start_epoch": 1,
       "shrinkage": 0.75,
       "minimum_threshold": 0.00005,
       "shrinkage_threshold": 0.0001,
       "strategy": "minimum_threshold_shrinkage"
     }
- }
+  }
 ```
