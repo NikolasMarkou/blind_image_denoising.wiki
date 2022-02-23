@@ -1,24 +1,12 @@
-# Training configuration
-
 The training configuration is in the form of a json file that follows the schema:
 
 ```json
 {
     "model": {
-        "pyramid": {
-          
-        },
-        "inverse_pyramid": {
-          
-        }
+
     },
     "train": {
-        "optimizer": {
-    
-        },
-        "prune": {
-          
-        }
+
     },
     "loss": {
     
