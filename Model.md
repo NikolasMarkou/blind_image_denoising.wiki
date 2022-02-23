@@ -1,5 +1,6 @@
 Describes the type and characteristics of model.
 
+# Options
 * `filters`: the number of filters per conv operations
 * `clip_values`: if true clip output values to [-0.5, 0.5]
 * `no_layers`: number of layers per level
