@@ -32,7 +32,7 @@ Describes the type and characteristics of model.
 
 # example
 ```json
-{
+"model": {
     "filters": 16,
     "no_layers": 5,
     "min_value": 0,
