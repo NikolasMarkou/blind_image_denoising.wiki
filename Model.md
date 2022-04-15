@@ -9,7 +9,6 @@ Describes the type and characteristics of model.
 * `kernel_size`: the kernel size of the convolution filter
 * `type`: type of mode (`resnet`, `sparse_resnet`, `gatenet`)
 * `batchnorm`: use batch normalization between layers
-* `stop_grads`: if true stop gradients from flowing to upper levels
 * `activation`: convolution activation
 * `shared_model`: if true use a shared model across scales 
 * `local_normalization`: integer, if > 0 then applies a local normalization 
@@ -20,14 +19,18 @@ Describes the type and characteristics of model.
 * `final_activation`: final activation at the end of the model
 * `input_shape`: the input shape (minus the batch)
 * `kernel_initializer`: kernel initializer 
+* `add_skip_with_input`: if true skip input to the final activation so model learns the diff
+* `add_residual_between_models`: if true the output of the previous scale is mixed with the input of the next scale
+* `noise_estimation_mixer`: (optional) describes the learnable mixer for the residuals between scales
+  * options same as model model
 * `pyramid`:
   * `levels`: how many multiscale levels to build.
-  * `type`: type of laplacian (*laplacian*, *gaussian*, *none*)
+  * `type`: type of laplacian (*laplacian*, *gaussian*, *gaussian_learnable*, *none*)
   * `xy_max`: expansion of the normal distribution
   * `kernel_size`: size of each level's convolution kernel
 * `inverse_pyramid`:
   * `levels`: how many multiscale levels to build.
-  * `type`: type of laplacian (*inverse_laplacian*, *inverse_gaussian*, *none*)
+  * `type`: type of laplacian (*laplacian*, *gaussian*, *gaussian_learnable*, *none*)
   * `xy_max`: expansion of the normal distribution
   * `kernel_size`: size of each level's convolution kernel
 
