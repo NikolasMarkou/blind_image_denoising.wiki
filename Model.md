@@ -33,33 +33,51 @@ Describes the type and characteristics of model.
 
 # Example
 ```json
-"model": {
+"model_denoise": {
     "filters": 16,
-    "no_layers": 5,
+    "no_layers": 10,
     "min_value": 0,
+    "add_var": false,
     "max_value": 255,
-    "kernel_size": 3,
-    "type": "resnet",
+    "kernel_size": 5,
+    "type": "gatenet",
     "batchnorm": true,
+    "activation": "elu",
+    "dropout_rate": -1,
     "clip_values": false,
-    "activation": "relu",
     "shared_model": true,
-    "local_normalization": 0,
+    "stop_gradient": false,
     "output_multiplier": 1.0,
+    "local_normalization": -1,
     "kernel_regularizer": "l1",
     "final_activation": "tanh",
-    "input_shape": ["?", "?", 1],
+    "add_skip_with_input": true,
+    "input_shape": ["?", "?", 3],
+    "add_residual_between_models": true,
     "kernel_initializer": "glorot_normal",
+    "noise_estimation_mixer": {
+      "input_shape": ["?", "?", 3],
+      "filters": 16,
+      "no_layers": 3,
+      "kernel_size": 5,
+      "type": "resnet",
+      "batchnorm": true,
+      "activation": "elu",
+      "final_activation": "elu",
+      "kernel_regularizer": "l1",
+      "kernel_initializer": "glorot_normal"
+    },
     "pyramid": {
-      "levels": 5,
+      "levels": 4,
       "type": "gaussian",
-      "xy_max": [2.0, 2.0],
-      "kernel_size": [7, 7]
+      "xy_max": [1.0, 1.0],
+      "kernel_size": [5, 5]
     },
     "inverse_pyramid": {
-      "levels": 5,
-      "type": "inverse_gaussian",
-      "xy_max": [2.0, 2.0],
-      "kernel_size": [7, 7]
+      "levels": 4,
+      "type": "gaussian",
+      "xy_max": [1.0, 1.0],
+      "kernel_size": [5, 5]
     }
 }
+```
