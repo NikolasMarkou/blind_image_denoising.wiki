@@ -26,11 +26,6 @@ Describes the type and characteristics of model.
   * `type`: type of laplacian (*laplacian*, *gaussian*, *gaussian_learnable*, *none*)
   * `xy_max`: expansion of the normal distribution
   * `kernel_size`: size of each level's convolution kernel
-* `inverse_pyramid`:
-  * `levels`: how many multiscale levels to build.
-  * `type`: type of laplacian (*laplacian*, *gaussian*, *gaussian_learnable*, *none*)
-  * `xy_max`: expansion of the normal distribution
-  * `kernel_size`: size of each level's convolution kernel
 
 # Example
 ```json
