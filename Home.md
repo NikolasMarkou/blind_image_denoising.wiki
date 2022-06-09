@@ -18,5 +18,5 @@ The training configuration is in the form of a `json` file that follows the sche
 ```
 
 ## Full examples
-* [resnet configuration example](../bfcnn/configs/resnet_grayscale_gaussian_4x3_shared_5x5_bn_16x3x3_mixer.json)
-* [gatenet configuration example](../bfcnn/configs/gatenet_color_gaussian_4x3_shared_10x5_bn_16x3x3_128x128_noise_mixer.json)
+* [simple resnet configuration example](../bfcnn/configs/resnet_color_1x5_non_shared_bn_16x3x3_128x128.json)
+* [multiscale resnet configuration example](../bfcnn/configs/resnet_color_laplacian_3x10_non_shared_bn_16x3x3_256x256_residual.json)
