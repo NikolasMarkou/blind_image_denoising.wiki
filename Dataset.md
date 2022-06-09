@@ -17,8 +17,8 @@ Describes how the dataset is parsed and prepared.
 * `additional_noise`: select randomly additive noise with mean 0 and std deviation from this list
 * `multiplicative_noise`: select randomly multiplicative noise with mean 1 and std deviation from this list
 * `inputs`: list of dictionaries
-* * `directory`: path to the images directory
-* * `dataset_shape`: resize input dataset to this size (height, width)
+  * `directory`: path to the images directory
+  * `dataset_shape`: resize input dataset to this size (height, width)
 
 # Example
 
