@@ -13,11 +13,13 @@ Describes how the dataset is parsed and prepared.
 * `random_rotate`: maximum radians for rotation augmentation
 * `random_up_down`: if true randomly invert up down
 * `random_left_right`: if true randomly invert left right
-* `dataset_shape`: resize input dataset to this size (height, width)
 * `input_shape`: randomly crop this size from each input image
 * `additional_noise`: select randomly additive noise with mean 0 and std deviation from this list
 * `multiplicative_noise`: select randomly multiplicative noise with mean 1 and std deviation from this list
-* `directory`: path to the images directory
+* 
+* `inputs`: list of dictionaries
+* * `directory`: path to the images directory
+* * `dataset_shape`: resize input dataset to this size (height, width)
 
 # Example
 
@@ -35,10 +37,14 @@ Describes how the dataset is parsed and prepared.
     "random_up_down": true,
     "color_mode": "grayscale",
     "random_left_right": true,
-    "dataset_shape": [256, 768],
     "input_shape": [256, 256, 1],
     "multiplicative_noise": [],
     "additional_noise": [5, 10, 20, 40, 60, 90],
-    "directory": "/media/data1_4tb/datasets/KITTI/data/depth/raw_image_values/"
+    "inputs": [
+      {
+        "dataset_shape": [256, 768],
+        "directory": "/media/data1_4tb/datasets/KITTI/data/depth/raw_image_values/"
+      }
+    ]
   }
 ```
